@@ -1,0 +1,20 @@
+{
+  "name": "classroom-api",
+  "version": "1.0.0",
+  "description": "Role-based REST API for courses and enrollments (students, instructors, admins) built with Node.js, Express and PostgreSQL",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "node src/migrate.js",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  }
+}
